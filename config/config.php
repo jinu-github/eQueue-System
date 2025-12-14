@@ -27,17 +27,22 @@ define('DEVELOPMENT_MODE', false);
 // Email Configuration - Gmail SMTP with PHPMailer (requires Google App Password)
 define('SMTP_HOST', 'smtp.gmail.com');
 define('SMTP_PORT', 587);
-define('SMTP_USERNAME', 'justinvillanueva98@gmail.com');
-define('SMTP_PASSWORD', 'qpvh mhwa glfp qrdd');
+define('SMTP_USERNAME', ''); //dito lalagay gmail pang send ng reset password link
+define('SMTP_PASSWORD', ''); //dtio naman google app password generate ka muna 
 define('SMTP_ENCRYPTION', 'tls');
-define('SMTP_FROM_EMAIL', 'justinvillanueva98@gmail.com');
+define('SMTP_FROM_EMAIL', '');//gmail ulit same lang
 define('SMTP_FROM_NAME', 'eQueue System');
 
 
 // SMS Configuration - iprogtech API
-define('IPROG_API_TOKEN', getenv('IPROG_API_TOKEN') ?: '6378a90b9b9f1a194c49135a7c55de80a6c50800');
-define('IPROG_API_URL', getenv('IPROG_API_URL') ?: 'https://sms.iprogtech.com/api/v1/sms_messages');
-define('SMS_SENDER_NAME', getenv('SMS_SENDER_NAME') ?: 'Ka Prets');
+// iProgTech API token (ilagay dito ang API token)
+define('', '');
+
+// iProgTech API URL (ilagay dito ang API URL)
+define('', '');
+
+// SMS sender name (pangalan na lalabas bilang sender ng SMS)
+define('SMS_SENDER_NAME', '');
 define('CLINIC_NAME', getenv('CLINIC_NAME') ?: 'Medicare Clinic');
 
 // SMS proximity threshold for automatic notifications (number of spots ahead)
